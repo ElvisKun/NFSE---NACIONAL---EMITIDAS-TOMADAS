@@ -19,3 +19,6 @@ venv/
 .idea/
 Thumbs.db
 Desktop.ini
+
+# Pacote local para upload manual
+*.zip
