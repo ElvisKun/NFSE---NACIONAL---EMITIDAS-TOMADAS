@@ -1,3 +1,11 @@
+"""
+Download em lote de NFSe via API ADN (Portal Nacional).
+
+Sincroniza documentos fiscais eletrônicos (DFe), salva XML/PDF organizados por
+empresa e competência, detecta cancelamentos e gera planilhas Excel.
+
+Uso: python MAIN.py --help
+"""
 from __future__ import annotations
 
 import argparse

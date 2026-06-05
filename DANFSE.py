@@ -1,8 +1,9 @@
 """
-Geração local de DANFSe com campos fiscais completos (retenções etc.).
+Geração local de DANFSe com campos fiscais completos.
 
 A biblioteca pynfse-nacional não extrai tribFed (vRetIRRF, vRetCSLL...) do XML.
-Este módulo enriquece os dados antes de gerar o PDF.
+Este módulo enriquece os dados antes de gerar o PDF, usado como fallback quando
+o download do PDF oficial falha.
 """
 
 from __future__ import annotations

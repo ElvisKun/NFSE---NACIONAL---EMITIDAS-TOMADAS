@@ -22,3 +22,6 @@ Desktop.ini
 
 # Pacote local para upload manual
 *.zip
+
+# Script local de publicação (uso interno)
+PUBLICAR.bat

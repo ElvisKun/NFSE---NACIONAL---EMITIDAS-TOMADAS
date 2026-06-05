@@ -1,4 +1,7 @@
-cryptography
-pynfse-nacional
-pandas
-xlsxwriter
+# NFSe Nacional — dependências
+# Python 3.10+
+
+cryptography>=42.0.0
+pynfse-nacional>=0.1.0
+pandas>=2.0.0
+xlsxwriter>=3.1.0

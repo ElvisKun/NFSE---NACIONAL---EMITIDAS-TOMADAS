@@ -1,7 +1,8 @@
 """
-Gera planilhas Excel de NFSe a partir dos XMLs salvos.
+Exportação de planilhas Excel a partir dos XMLs de NFSe salvos.
 
-Inclui colunas de retenções e totais lidos diretamente do XML.
+Consolida notas emitidas e tomadas com retenções e totais lidos diretamente
+do XML, incluindo colunas fiscais ausentes no portal web.
 """
 
 from __future__ import annotations
