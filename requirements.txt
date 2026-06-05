@@ -1,0 +1,4 @@
+cryptography
+pynfse-nacional
+pandas
+xlsxwriter

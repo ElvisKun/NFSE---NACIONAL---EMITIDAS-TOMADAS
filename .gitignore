@@ -1,0 +1,21 @@
+# Certificados digitais (NUNCA publicar)
+CERTIFICADOS/
+*.pfx
+*.p12
+
+# Downloads com XML/PDF/planilhas de clientes
+DOWNLOADS/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv/
+venv/
+
+# IDE / sistema
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
